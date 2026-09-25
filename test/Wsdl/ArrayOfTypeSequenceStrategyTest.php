@@ -7,7 +7,7 @@ use Laminas\Soap\Wsdl\ComplexTypeStrategy\ArrayOfTypeSequence;
 use LaminasTest\Soap\TestAsset\SequenceTest;
 use LaminasTest\Soap\WsdlTestHelper;
 
-class ArrayOfTypeSequenceStrategyTest extends WsdlTestHelper
+final class ArrayOfTypeSequenceStrategyTest extends WsdlTestHelper
 {
     public function setUp(): void
     {

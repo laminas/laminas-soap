@@ -9,7 +9,7 @@ use LaminasTest\Soap\TestAsset\ComplexObjectWithObjectStructure;
 use LaminasTest\Soap\TestAsset\ComplexTypeA;
 use LaminasTest\Soap\WsdlTestHelper;
 
-class ArrayOfTypeComplexStrategyTest extends WsdlTestHelper
+final class ArrayOfTypeComplexStrategyTest extends WsdlTestHelper
 {
     public function setUp(): void
     {

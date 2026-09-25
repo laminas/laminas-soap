@@ -32,7 +32,7 @@ use const SOAP_ENCODED;
 use const SOAP_RPC;
 use const WSDL_CACHE_NONE;
 
-class ClientTest extends TestCase
+final class ClientTest extends TestCase
 {
     public function setUp(): void
     {

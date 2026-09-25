@@ -24,7 +24,7 @@ use function unlink;
 
 use const LIBXML_VERSION;
 
-class WsdlTest extends WsdlTestHelper
+final class WsdlTest extends WsdlTestHelper
 {
     public function testConstructor()
     {

@@ -14,7 +14,7 @@ use stdClass;
 /**
  * .NET SOAP client tester.
  */
-class DotNetTest extends TestCase
+final class DotNetTest extends TestCase
 {
     use DeprecatedAssertionsTrait;
 

@@ -20,7 +20,7 @@ use function get_class;
  * @group      Laminas_Soap
  * @group      Laminas_Soap_Wsdl
  */
-class CompositeStrategyTest extends WsdlTestHelper
+final class CompositeStrategyTest extends WsdlTestHelper
 {
     public function setUp(): void
     {

@@ -36,7 +36,7 @@ use const SOAP_PERSISTENCE_REQUEST;
 use const SOAP_PERSISTENCE_SESSION;
 use const SOAP_SINGLE_ELEMENT_ARRAYS;
 
-class ServerTest extends TestCase
+final class ServerTest extends TestCase
 {
     public function setUp(): void
     {

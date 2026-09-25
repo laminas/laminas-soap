@@ -8,7 +8,7 @@ use LaminasTest\Soap\TestAsset\WsdlTestClass;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 
-class ReflectionDocumentationTest extends TestCase
+final class ReflectionDocumentationTest extends TestCase
 {
     private ReflectionDocumentation $documentation;
 

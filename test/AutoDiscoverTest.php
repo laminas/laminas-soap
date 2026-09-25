@@ -38,7 +38,7 @@ use function unlink;
 
 use const XML_ELEMENT_NODE;
 
-class AutoDiscoverTest extends TestCase
+final class AutoDiscoverTest extends TestCase
 {
     /** @var AutoDiscover */
     protected $server;

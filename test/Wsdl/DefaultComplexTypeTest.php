@@ -15,7 +15,7 @@ use ReflectionProperty;
 /**
  * @covers \Laminas\Soap\Wsdl\ComplexTypeStrategy\DefaultComplexType
  */
-class DefaultComplexTypeTest extends WsdlTestHelper
+final class DefaultComplexTypeTest extends WsdlTestHelper
 {
     use ProphecyTrait;
 

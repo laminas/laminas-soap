@@ -11,7 +11,7 @@ use stdClass;
 
 use function ini_set;
 
-class DocumentLiteralWrapperTest extends TestCase
+final class DocumentLiteralWrapperTest extends TestCase
 {
     public const WSDL = '/_files/calculator.wsdl';
 

@@ -10,7 +10,7 @@ use stdClass;
 use function count;
 use function getenv;
 
-class OnlineTest extends TestCase
+final class OnlineTest extends TestCase
 {
     /** @var string */
     protected $baseuri;

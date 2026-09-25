@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.13.1@1e3b7f0a8ab32b23197b91107adc0a7ed8a05b51">
+<files psalm-version="6.18.0@536dd6236b39a5115385b0307b42d6d1ad431a02">
   <file src="src/AutoDiscover.php">
     <ArgumentTypeCoercion>
       <code><![CDATA[$wsdl]]></code>
@@ -902,9 +902,6 @@
     </PossiblyNullArgument>
   </file>
   <file src="test/AutoDiscover/OnlineTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[OnlineTest]]></code>
-    </ClassMustBeFinal>
     <MissingOverrideAttribute>
       <code><![CDATA[public function setUp(): void]]></code>
     </MissingOverrideAttribute>
@@ -964,9 +961,6 @@
     </UndefinedMethod>
   </file>
   <file src="test/AutoDiscoverTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[AutoDiscoverTest]]></code>
-    </ClassMustBeFinal>
     <InvalidArgument>
       <code><![CDATA[$nodes]]></code>
       <code><![CDATA[["bogus"]]]></code>
@@ -1044,9 +1038,6 @@
     </UndefinedMethod>
   </file>
   <file src="test/Client/DotNetTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[DotNetTest]]></code>
-    </ClassMustBeFinal>
     <DeprecatedMethod>
       <code><![CDATA[returnValue]]></code>
     </DeprecatedMethod>
@@ -1089,9 +1080,6 @@
     </UnusedClosureParam>
   </file>
   <file src="test/ClientTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[ClientTest]]></code>
-    </ClassMustBeFinal>
     <InvalidArgument>
       <code><![CDATA[$wsdlFilename]]></code>
       <code><![CDATA['World']]></code>
@@ -1148,9 +1136,6 @@
     </UnusedVariable>
   </file>
   <file src="test/Server/DocumentLiteralWrapperTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[DocumentLiteralWrapperTest]]></code>
-    </ClassMustBeFinal>
     <MissingOverrideAttribute>
       <code><![CDATA[public function setUp(): void]]></code>
     </MissingOverrideAttribute>
@@ -1162,9 +1147,6 @@
     </UndefinedMagicMethod>
   </file>
   <file src="test/ServerTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[ServerTest]]></code>
-    </ClassMustBeFinal>
     <InvalidArgument>
       <code><![CDATA["bogus"]]></code>
       <code><![CDATA[$int]]></code>
@@ -1569,9 +1551,6 @@
     </UnusedClass>
   </file>
   <file src="test/Wsdl/ArrayOfTypeComplexStrategyTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[ArrayOfTypeComplexStrategyTest]]></code>
-    </ClassMustBeFinal>
     <MissingOverrideAttribute>
       <code><![CDATA[public function setUp(): void]]></code>
     </MissingOverrideAttribute>
@@ -1669,9 +1648,6 @@
     </UnusedVariable>
   </file>
   <file src="test/Wsdl/ArrayOfTypeSequenceStrategyTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[ArrayOfTypeSequenceStrategyTest]]></code>
-    </ClassMustBeFinal>
     <InvalidReturnStatement>
       <code><![CDATA[[
             [
@@ -1783,9 +1759,6 @@
     </UndefinedMethod>
   </file>
   <file src="test/Wsdl/CompositeStrategyTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[CompositeStrategyTest]]></code>
-    </ClassMustBeFinal>
     <InvalidArgument>
       <code><![CDATA[[]]]></code>
     </InvalidArgument>
@@ -1807,9 +1780,6 @@
     </MissingReturnType>
   </file>
   <file src="test/Wsdl/DefaultComplexTypeTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[DefaultComplexTypeTest]]></code>
-    </ClassMustBeFinal>
     <MissingOverrideAttribute>
       <code><![CDATA[public function setUp(): void]]></code>
     </MissingOverrideAttribute>
@@ -1833,9 +1803,6 @@
     </UndefinedMagicMethod>
   </file>
   <file src="test/Wsdl/DocumentationStrategy/ReflectionDocumentationTest.php">
-    <ClassMustBeFinal>
-      <code><![CDATA[ReflectionDocumentationTest]]></code>
-    </ClassMustBeFinal>
     <MissingOverrideAttribute>
       <code><![CDATA[protected function setUp(): void]]></code>
     </MissingOverrideAttribute>
@@ -1853,9 +1820,6 @@
     <ArgumentTypeCoercion>
       <code><![CDATA[$nodes->item(0)]]></code>
     </ArgumentTypeCoercion>
-    <ClassMustBeFinal>
-      <code><![CDATA[WsdlTest]]></code>
-    </ClassMustBeFinal>
     <ImplicitToStringCast>
       <code><![CDATA[$operationUrl]]></code>
       <code><![CDATA[$serviceUrl]]></code>
