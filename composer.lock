@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "721e80b445e4ee9b55cfa01e5727e9c0",
+    "content-hash": "492771e20c3f4e4528af2b84abea3613",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -6301,7 +6301,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-dom": "*",
         "ext-soap": "*"
     },
